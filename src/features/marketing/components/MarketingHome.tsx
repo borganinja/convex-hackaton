@@ -1,0 +1,290 @@
+import { Link } from '@tanstack/react-router';
+import {
+  ArrowRight,
+  Bot,
+  Search,
+  Settings,
+  Sparkles,
+  Trophy,
+  Upload,
+  Users,
+  Vote,
+} from 'lucide-react';
+import { SiGithub } from 'react-icons/si';
+import { Button } from '~/components/ui/button';
+
+export function MarketingHome() {
+  return (
+    <div className="flex flex-col gap-16 py-16">
+      <section className="text-center space-y-6">
+        <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
+          Hackathons made easy
+        </span>
+        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+          Launch or discover a Hackathon
+        </h1>
+        <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+          Create your own hackathon with AI-powered submission insights, automatic screenshot
+          capture, interactive code analysis, and spectacular winner reveals. Or discover exciting
+          hackathons to join and showcase your skills.
+        </p>
+        <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
+          <Button asChild size="lg">
+            <Link to="/register" preload="intent" className="inline-flex items-center gap-2">
+              Start Your Hackathon
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+          <Button asChild variant="outline" size="lg">
+            <Link to="/h" preload="intent" className="inline-flex items-center gap-2">
+              Find Hackathons
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+        <div className="flex items-center justify-center gap-2 mt-4">
+          <span className="text-xs text-muted-foreground">
+            Join hackathons for free. 3 submissions free for organizers.
+          </span>
+        </div>
+      </section>
+
+      {/* How it Works Section */}
+      <section className="rounded-3xl border border-border bg-linear-to-br from-green-500/5 to-emerald-500/5 p-10 shadow-sm">
+        <div className="text-center space-y-3 mb-10">
+          <span className="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+            How it Works
+          </span>
+          <h2 className="text-3xl font-semibold text-foreground sm:text-4xl">
+            Launch your hackathon in minutes
+          </h2>
+          <p className="text-base text-muted-foreground">
+            From idea to spectacular winner announcement - we've automated everything in between.
+          </p>
+        </div>
+
+        <div className="grid gap-8 lg:grid-cols-5">
+          <div className="flex gap-4 lg:flex-col lg:text-center lg:items-center lg:space-y-4 lg:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-500/10 lg:mx-auto shrink-0">
+              <Settings className="h-8 w-8 text-blue-600" />
+            </div>
+            <div className="space-y-2 lg:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Setup & Invite</h3>
+              <p className="text-sm text-muted-foreground">
+                Configure your hackathon details and invite judges to get started
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 lg:flex-col lg:text-center lg:items-center lg:space-y-4 lg:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-green-500/10 lg:mx-auto shrink-0">
+              <Upload className="h-8 w-8 text-green-600" />
+            </div>
+            <div className="space-y-2 lg:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Collect Submissions</h3>
+              <p className="text-sm text-muted-foreground">
+                Participants submit their projects with GitHub links
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 lg:flex-col lg:text-center lg:items-center lg:space-y-4 lg:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-orange-500/10 lg:mx-auto shrink-0">
+              <Bot className="h-8 w-8 text-orange-600" />
+            </div>
+            <div className="space-y-2 lg:text-center">
+              <h3 className="text-lg font-semibold text-foreground">AI Processes</h3>
+              <p className="text-sm text-muted-foreground">
+                Submissions auto-analyzed with summaries, screenshots & repo chat
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 lg:flex-col lg:text-center lg:items-center lg:space-y-4 lg:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-purple-500/10 lg:mx-auto shrink-0">
+              <Vote className="h-8 w-8 text-purple-600" />
+            </div>
+            <div className="space-y-2 lg:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Voting</h3>
+              <p className="text-sm text-muted-foreground">
+                Judges score projects to determine winners
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 lg:flex-col lg:text-center lg:items-center lg:space-y-4 lg:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-pink-500/10 lg:mx-auto shrink-0">
+              <Sparkles className="h-8 w-8 text-pink-600" />
+            </div>
+            <div className="space-y-2 lg:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Celebrate</h3>
+              <p className="text-sm text-muted-foreground">
+                Live judging, leaderboards, and winner reveals
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="text-center mt-8">
+          <Button asChild size="lg">
+            <Link to="/register" preload="intent" className="inline-flex items-center gap-2">
+              Start Your Hackathon Now
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+      </section>
+
+      {/* New Discover Hackathons Section */}
+      <section className="rounded-3xl border border-border bg-linear-to-br from-blue-500/5 to-purple-500/5 p-10 shadow-sm">
+        <div className="text-center space-y-3 mb-10">
+          <span className="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+            Join the Community
+          </span>
+          <h2 className="text-3xl font-semibold text-foreground sm:text-4xl">
+            Discover hackathons happening now
+          </h2>
+          <p className="text-base text-muted-foreground">
+            Browse public hackathons, submit your projects, and compete with developers worldwide.
+          </p>
+        </div>
+
+        <div className="grid gap-8 md:grid-cols-3">
+          <div className="flex gap-4 md:flex-col md:text-center md:items-center md:space-y-4 md:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-500/10 md:mx-auto shrink-0">
+              <Search className="h-8 w-8 text-blue-600" />
+            </div>
+            <div className="space-y-2 md:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Browse</h3>
+              <p className="text-sm text-muted-foreground">
+                Explore hackathons by category, deadline, or popularity. Find the perfect challenge
+                for your skills and interests.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 md:flex-col md:text-center md:items-center md:space-y-4 md:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-purple-500/10 md:mx-auto shrink-0">
+              <Users className="h-8 w-8 text-purple-600" />
+            </div>
+            <div className="space-y-2 md:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Join</h3>
+              <p className="text-sm text-muted-foreground">
+                Connect with organizers and fellow participants. Get insights into judging criteria
+                and submission requirements before you start.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 md:flex-col md:text-center md:items-center md:space-y-4 md:gap-0">
+            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-green-500/10 md:mx-auto shrink-0">
+              <Trophy className="h-8 w-8 text-green-600" />
+            </div>
+            <div className="space-y-2 md:text-center">
+              <h3 className="text-lg font-semibold text-foreground">Showcase</h3>
+              <p className="text-sm text-muted-foreground">
+                Submit your projects with automatic processing, screenshots, and AI-generated
+                summaries that highlight your best work to judges.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="text-center mt-8">
+          <Button asChild size="lg" variant="outline">
+            <Link to="/h" preload="intent" className="inline-flex items-center gap-2">
+              Browse Hackathons
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+      </section>
+
+      <section className="rounded-3xl border border-border bg-card p-10 shadow-sm">
+        <div className="text-center space-y-3 mb-10">
+          <span className="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+            Choose Your Deployment
+          </span>
+          <h2 className="text-3xl font-semibold text-foreground sm:text-4xl">
+            Hosted or self-hosted options
+          </h2>
+          <p className="text-base text-muted-foreground">
+            Run your hackathon with full control, or let us handle everything.
+          </p>
+        </div>
+
+        <div className="grid gap-8 md:grid-cols-2 max-w-6xl mx-auto">
+          {/* Hosted Option */}
+          <div className="relative rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+            <div className="absolute -top-3 left-1/2 -translate-x-1/2">
+              <span className="rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground">
+                Recommended
+              </span>
+            </div>
+            <div className="text-center space-y-6">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-2">Pay as you go</h3>
+                <p className="text-muted-foreground">
+                  We manage everything - just focus on your hackathon. No credit card required.
+                </p>
+              </div>
+
+              <div className="space-y-4">
+                <div className="flex items-center justify-center gap-4">
+                  <div className="text-center">
+                    <div className="text-4xl font-bold text-foreground">$0</div>
+                    <div className="text-sm text-muted-foreground">first 3 submissions</div>
+                  </div>
+                  <div className="text-2xl text-muted-foreground">+</div>
+                  <div className="text-center">
+                    <div className="text-4xl font-bold text-foreground">$0.10</div>
+                    <div className="text-sm text-muted-foreground">per additional submission</div>
+                  </div>
+                </div>
+              </div>
+
+              <Button asChild className="w-full" size="lg">
+                <Link to="/register" preload="intent">
+                  Start your Hackathon
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+          {/* Self-Hosted Option */}
+          <div className="relative rounded-2xl border border-border bg-background p-8 shadow-lg">
+            <div className="text-center space-y-6">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-2">Self-Hosted</h3>
+                <p className="text-muted-foreground">
+                  Clone the repository and deploy on your own infrastructure with full control.
+                </p>
+              </div>
+
+              <div className="space-y-4">
+                <div className="flex items-center justify-center">
+                  <div className="text-center">
+                    <div className="text-4xl font-bold text-foreground">$0</div>
+                    <div className="text-sm text-muted-foreground">forever free</div>
+                  </div>
+                </div>
+              </div>
+
+              <Button asChild variant="outline" size="lg" className="w-full">
+                <a
+                  href="https://github.com/dyeoman2/hackathon"
+                  className="inline-flex items-center gap-2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <SiGithub className="h-4 w-4" />
+                  Get the Code
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
